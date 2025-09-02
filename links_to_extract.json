@@ -1,0 +1,247 @@
+{
+    "References": [
+      {
+        "name": "Command Line Interface",
+        "url": "https://v2.tauri.app/reference/cli/"
+      },
+      {
+        "name": "Security",
+        "sub_categories": [
+          {
+            "name": "Capability",
+            "url": "https://v2.tauri.app/reference/acl/capability/"
+          },
+          {
+            "name": "Permission",
+            "url": "https://v2.tauri.app/reference/acl/permission/"
+          },
+          {
+            "name": "Scope",
+            "url": "https://v2.tauri.app/reference/acl/scope/"
+          },
+          {
+            "name": "Core Permissions",
+            "url": "https://v2.tauri.app/reference/acl/core-permissions/"
+          }
+        ]
+      },
+      {
+        "name": "Configuration",
+        "url": "https://v2.tauri.app/reference/config/"
+      },
+      {
+        "name": "Environment Variables",
+        "url": "https://v2.tauri.app/reference/environment-variables/"
+      },
+      {
+        "name": "Webview Versions",
+        "url": "https://v2.tauri.app/reference/webview-versions/"
+      },
+      {
+        "name": "JavaScript",
+        "sub_categories": [
+          {
+            "name": "api",
+            "sub_categories": [
+              {
+                "name": "@tauri-apps/api",
+                "url": "https://v2.tauri.app/reference/javascript/api/"
+              },
+              {
+                "name": "app",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespaceapp/"
+              },
+              {
+                "name": "dialog",
+                "url": "https://v2.tauri.app/reference/javascript/dialog/"
+              },
+              {
+                "name": "event",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespaceevent/"
+              },
+              {
+                "name": "fs",
+                "url": "https://v2.tauri.app/reference/javascript/fs/"
+              },
+              {
+                "name": "http",
+                "url": "https://v2.tauri.app/reference/javascript/http/"
+              },
+              {
+                "name": "log",
+                "url": "https://v2.tauri.app/reference/javascript/log/"
+              },
+              {
+                "name": "notification",
+                "url": "https://v2.tauri.app/reference/javascript/notification/"
+              },
+              {
+                "name": "os",
+                "url": "https://v2.tauri.app/reference/javascript/os/"
+              },
+              {
+                "name": "path",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespacepath/"
+              },
+              {
+                "name": "process",
+                "url": "https://v2.tauri.app/reference/javascript/process/"
+              },
+              {
+                "name": "shell",
+                "url": "https://v2.tauri.app/reference/javascript/shell/"
+              },
+              {
+                "name": "updater",
+                "url": "https://v2.tauri.app/reference/javascript/updater/"
+              },
+              {
+                "name": "window",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespacewindow/"
+              },
+              {
+                "name": "core",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespacecore/"
+              },
+              {
+                "name": "dpi",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespacedpi/"
+              },
+              {
+                "name": "image",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespaceimage/"
+              },
+              {
+                "name": "menu",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespacemenu/"
+              },
+              {
+                "name": "mocks",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespacemocks/"
+              },
+              {
+                "name": "path",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespacepath/"
+              },
+              {
+                "name": "tray",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespacetray/"
+              },
+              {
+                "name": "webview",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespacewebview/"
+              },
+              {
+                "name": "webviewWindow",
+                "url": "https://v2.tauri.app/reference/javascript/api/namespacewebviewwindow/"
+              }
+            ]
+          },
+          {
+            "name": "autostart",
+            "url": "https://v2.tauri.app/reference/javascript/autostart/"
+          },
+          {
+            "name": "barcode-scanner",
+            "url": "https://v2.tauri.app/reference/javascript/barcode-scanner/"
+          },
+          {
+            "name": "biometric",
+            "url": "https://v2.tauri.app/reference/javascript/biometric/"
+          },
+          {
+            "name": "cli",
+            "url": "https://v2.tauri.app/reference/javascript/cli/"
+          },
+          {
+            "name": "clipboard-manager",
+            "url": "https://v2.tauri.app/reference/javascript/clipboard-manager/"
+          },
+          {
+            "name": "deep-link",
+            "url": "https://v2.tauri.app/reference/javascript/deep-link/"
+          },
+          {
+            "name": "dialog",
+            "url": "https://v2.tauri.app/reference/javascript/dialog/"
+          },
+          {
+            "name": "fs",
+            "url": "https://v2.tauri.app/reference/javascript/fs/"
+          },
+          {
+            "name": "global-shortcut",
+            "url": "https://v2.tauri.app/reference/javascript/global-shortcut/"
+          },
+          {
+            "name": "http",
+            "url": "https://v2.tauri.app/reference/javascript/http/"
+          },
+          {
+            "name": "log",
+            "url": "https://v2.tauri.app/reference/javascript/log/"
+          },
+          {
+            "name": "nfc",
+            "url": "https://v2.tauri.app/reference/javascript/nfc/"
+          },
+          {
+            "name": "notification",
+            "url": "https://v2.tauri.app/reference/javascript/notification/"
+          },
+          {
+            "name": "opener",
+            "url": "https://v2.tauri.app/reference/javascript/opener/"
+          },
+          {
+            "name": "os",
+            "url": "https://v2.tauri.app/reference/javascript/os/"
+          },
+          {
+            "name": "positioner",
+            "url": "https://v2.tauri.app/reference/javascript/positioner/"
+          },
+          {
+            "name": "process",
+            "url": "https://v2.tauri.app/reference/javascript/process/"
+          },
+          {
+            "name": "shell",
+            "url": "https://v2.tauri.app/reference/javascript/shell/"
+          },
+          {
+            "name": "sql",
+            "url": "https://v2.tauri.app/reference/javascript/sql/"
+          },
+          {
+            "name": "store",
+            "url": "https://v2.tauri.app/reference/javascript/store/"
+          },
+          {
+            "name": "stronghold",
+            "url": "https://v2.tauri.app/reference/javascript/stronghold/"
+          },
+          {
+            "name": "updater",
+            "url": "https://v2.tauri.app/reference/javascript/updater/"
+          },
+          {
+            "name": "upload",
+            "url": "https://v2.tauri.app/reference/javascript/upload/"
+          },
+          {
+            "name": "websocket",
+            "url": "https://v2.tauri.app/reference/javascript/websocket/"
+          },
+          {
+            "name": "window-state",
+            "url": "https://v2.tauri.app/reference/javascript/window-state/"
+          }
+        ]
+      },
+      {
+        "name": "Rust (docs.rs)",
+        "url": "https://docs.rs/tauri/2.0.0/"
+      }
+    ]
+  }
